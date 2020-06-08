@@ -9,6 +9,6 @@ We plan release mobile versions as well.
 
 1. Why It is Developed
 
-2. Contribution Guid
+2. Contribution Guide
 
 3. Creators
