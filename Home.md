@@ -9,6 +9,10 @@ We plan release mobile versions as well.
 
 1. Why It is Developed
 
+
 2. Contribution Guide
+ - Development Environment  
+ - Code Structure
+ - Coding Convention
 
 3. Creators
