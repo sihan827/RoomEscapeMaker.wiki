@@ -14,7 +14,16 @@ We plan to upgrade java into openjdk(jdk 12+ ) with openjfx.
 Until then, it is safe to use jdk 8.
 
 # Coding Convention
+We follow google coding convention for java.
+Some major conventions are
+1. CamelCase
+2. UI element funcions: onClickButtonName(ActionEvent event)
 
-1. 
+3. UI element ids: elementNameElementType
+
+for more information, here are full coding convention we follow
+
+[Google Java Coding Convention](https://google.github.io/styleguide/javaguide.html)
+
 
 
