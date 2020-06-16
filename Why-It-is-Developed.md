@@ -11,5 +11,5 @@ It was created as an purpose of
 In this project particular, it is an desktop application for creating room escape game. 
 Future milestone includes smartphone games and its community platform, where people can play each other's games and share.
 
-
 # RE:Maker
+![RE:Maker Logo](https://user-images.githubusercontent.com/42037616/84731763-ea79cd80-afd4-11ea-92c5-cb13ee8be194.png)
