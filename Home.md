@@ -15,4 +15,4 @@ We plan to release mobile versions as well.
  - Code Structure
  - Coding Convention
 
-3. Creators
+3. Contributors
