@@ -25,5 +25,17 @@ for more information, here are full coding convention we follow
 
 [Google Java Coding Convention](https://google.github.io/styleguide/javaguide.html)
 
+# How to Contribute
 
+ * bug fixes
+   1. first read the issues to see if there is same one
+   2. if not, write a new one!
+   3. make a pull request to dev branch!
+   4. become a collaborator
 
+ * Additional functions
+   1. first read the issues and pull requests to see if there is same one
+   2. make a pull request! 
+   3. reviews and reviews
+
+Can't wait for contribution!
